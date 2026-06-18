@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+
+# Config (用户配置，含飞书表 ID 等私有信息)
+xhs_config.json
+
+# Run artifacts (运行产物)
+runs/
+*.ndjson
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

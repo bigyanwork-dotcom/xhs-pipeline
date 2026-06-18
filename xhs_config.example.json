@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "_说明": "这是小红书爆款分析工具的示例配置文件。复制为 xhs_config.json 后编辑。",
+
+  "lark": {
+    "base_token_env_var": "LARK_BASE_TOKEN",
+    "default_identity": "user",
+    "analysis_table_id": "",
+    "analysis_table_name": "小红书爆款分析日报",
+    "source_table_id": "",
+    "source_table_name": "06_小红书爆款素材提交"
+  },
+
+  "paths": {
+    "runs_dir": "runs"
+  },
+
+  "content_domains": [
+    { "name": "交房准备", "keywords": ["交房", "验房", "收房", "交付"] },
+    { "name": "AI装修决策", "keywords": ["AI", "ai", "户型", "动线", "预算", "报价"] },
+    { "name": "装修避坑监工", "keywords": ["避坑", "监工", "施工", "硬装", "材料", "插座", "用胶", "水电", "泥瓦"] },
+    { "name": "家电家居", "keywords": ["家电", "家居", "居家", "好物", "水槽", "冰箱", "烟机", "洗碗机"] },
+    { "name": "智能家居", "keywords": ["智能", "全屋智能"] },
+    { "name": "空间布局", "keywords": ["布局", "空间", "小卧室", "床位"] },
+    { "name": "其他", "keywords": [] }
+  ],
+
+  "select_options": {
+    "time_window_options": ["48小时优先", "7天补足", "14天补充"],
+    "evidence_options": ["已验证", "候选", "证据不足"],
+    "selection_options": ["精选10", "深拆3"],
+    "extraction_options": ["完整转写", "部分提取", "页面降级", "失败"],
+    "reference_level_options": ["强烈建议借鉴", "部分可参考", "无借鉴意义"],
+    "reference_direction_options": ["选题", "内容架构", "标题公式", "封面方向", "评论区钩子", "无"],
+    "comment_signal_keywords": ["评论", "求", "资料", "链接", "方案", "清单", "争议", "痛点", "提问", "留言", "复刻"],
+    "template_snippets": [
+      "标题钩子", "展示装修痛点", "命中选题", "高频决策焦虑",
+      "改成普通业主避坑任务", "页面取证阶段未完整展开评论"
+    ],
+    "deepdive_placeholders": ["需填写", "（填写", "| （填写） |"]
+  },
+
+  "field_definitions": []
+}
